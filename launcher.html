@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>React Project - Run Instructions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #1C1C1C;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 1rem;
+        }
+        
+        .container {
+            text-align: center;
+            background: rgba(28, 28, 28, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 2.5rem;
+            border-radius: 1.5rem;
+            border: 1px solid #6A0DAD;
+            max-width: 550px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 0.5s ease;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 1.8rem;
+            background: linear-gradient(135deg, #6A0DAD 0%, #9B4DCF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+        
+        p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+        
+        .info-box {
+            background: rgba(106, 13, 173, 0.1);
+            border-radius: 1rem;
+            padding: 1.2rem;
+            margin: 1.5rem 0;
+            border: 1px solid rgba(106, 13, 173, 0.3);
+        }
+        
+        .code-block {
+            background: #0a0a0a;
+            padding: 1.2rem;
+            border-radius: 0.75rem;
+            margin: 1rem 0;
+            text-align: left;
+            border-left: 3px solid #6A0DAD;
+        }
+        
+        code {
+            font-family: 'SF Mono', 'Fira Code', 'Courier New', monospace;
+            font-size: 0.85rem;
+            color: #9B4DCF;
+            display: block;
+            padding: 0.35rem 0;
+        }
+        
+        .command-line {
+            background: #0a0a0a;
+            padding: 0.8rem 1rem;
+            border-radius: 0.5rem;
+            font-family: monospace;
+            font-size: 0.85rem;
+            margin: 0.5rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            border: 1px solid rgba(106, 13, 173, 0.3);
+        }
+        
+        .command-line span {
+            color: #9B4DCF;
+        }
+        
+        .copy-btn {
+            background: rgba(106, 13, 173, 0.3);
+            border: 1px solid #6A0DAD;
+            padding: 0.3rem 0.8rem;
+            border-radius: 0.5rem;
+            font-size: 0.7rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: #9B4DCF;
+        }
+        
+        .copy-btn:hover {
+            background: #6A0DAD;
+            color: white;
+        }
+        
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 0.8rem 1.8rem;
+            border-radius: 2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: none;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 0.9rem;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #6A0DAD, #9B4DCF);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(106, 13, 173, 0.4);
+        }
+        
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border: 1px solid #6A0DAD;
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(106, 13, 173, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        hr {
+            border-color: rgba(106, 13, 173, 0.3);
+            margin: 1.5rem 0;
+        }
+        
+        .warning {
+            color: #ffaa44;
+            font-size: 0.8rem;
+            margin-top: 1rem;
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 1.5rem;
+            }
+            
+            h1 {
+                font-size: 1.4rem;
+            }
+            
+            .btn {
+                padding: 0.6rem 1.2rem;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">⚛️</div>
+        <h1>React Application</h1>
+        <p>This is a React project that requires a development server to run.<br>Follow the steps below to launch it locally.</p>
+        
+        <div class="info-box">
+            <strong style="color: #9B4DCF;">📦 Project Info</strong>
+            <div class="command-line">
+                <span>📁</span> React E-Commerce Store
+            </div>
+            <div class="command-line">
+                <span>⚡</span> Built with React, Context API, React Router
+            </div>
+        </div>
+        
+        <div class="code-block">
+            <strong style="color: #9B4DCF; display: block; margin-bottom: 0.8rem;">🚀 To run this project:</strong>
+            <code>1. Open terminal in this folder</code>
+            <code>2. npm install</code>
+            <code>3. npm start</code>
+            <code>4. Open http://localhost:3000</code>
+        </div>
+        
+        <div class="code-block">
+            <strong style="color: #9B4DCF; display: block; margin-bottom: 0.8rem;">📦 Or build for production:</strong>
+            <code>npm run build</code>
+            <code>npx serve -s build</code>
+        </div>
+        
+        <hr>
+        
+        <p class="warning">⚠️ Note: Opening index.html directly will NOT work.<br>React apps must be served through a development server.</p>
+        
+        <div class="btn-group">
+            <button class="btn btn-secondary" onclick="window.location.href='/'">← Back to Portfolio</button>
+            <button class="btn btn-primary" onclick="copyAllCommands()">📋 Copy All Commands</button>
+        </div>
+    </div>
+    
+    <script>
+        function copyAllCommands() {
+            const commands = `cd "${window.location.pathname.split('/').slice(0, -1).join('/') || '.'}"\nnpm install\nnpm start`;
+            navigator.clipboard.writeText(commands).then(() => {
+                const btn = event.target;
+                const originalText = btn.textContent;
+                btn.textContent = '✅ Copied!';
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                }, 2000);
+            }).catch(() => {
+                alert('Please copy the commands manually');
+            });
+        }
+        
+        // Optional: Detect if running from file:// protocol
+        if (window.location.protocol === 'file:') {
+            console.log('⚠️ React project opened directly - showing instructions');
+        }
+    </script>
+</body>
+</html>
